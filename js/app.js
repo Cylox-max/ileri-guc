@@ -8,14 +8,13 @@
 
 // Ürün listesi: her ürün bir nesne, hepsi bir dizi içinde
 const urunler = [
-  { id: 1, ad: "İleri Güç Whey Protein", altBaslik: "Clean Bulk Formula", kategori: "protein", fiyat: 1899, gorsel: "images/protein.svg", aciklama: "Porsiyon başına 24 g protein. Temiz büyüme dönemi için günlük temel destek.", oneCikan: true },
-  { id: 2, ad: "İleri Güç Creatine Monohydrate", altBaslik: "Maksimum Güç", kategori: "guc", fiyat: 749, gorsel: "images/kreatin.svg", aciklama: "Saf kreatin monohidrat. Ağır setlerde güç ve dayanıklılık desteği.", oneCikan: true },
-  { id: 3, ad: "İleri Güç Pre-Workout", altBaslik: "Patlayıcı Enerji", kategori: "enerji", fiyat: 999, gorsel: "images/enerji.svg", aciklama: "Ağır antrenmanlar için maksimum odaklanma ve temiz enerji.", oneCikan: true },
-  { id: 4, ad: "İleri Güç Whey İzolat", altBaslik: "Saf Protein", kategori: "protein", fiyat: 2299, gorsel: "images/protein.svg", aciklama: "Düşük yağ ve karbonhidrat içeriğiyle hızlı emilen izolat protein.", oneCikan: false },
-  { id: 5, ad: "İleri Güç Mass Gainer", altBaslik: "Kontrollü Kilo Artışı", kategori: "protein", fiyat: 1599, gorsel: "images/protein.svg", aciklama: "Kalori ihtiyacını karşılamakta zorlananlar için karbonhidrat ve protein karışımı.", oneCikan: false },
-  { id: 6, ad: "İleri Güç Kreatin Kapsül", altBaslik: "Pratik Kullanım", kategori: "guc", fiyat: 699, gorsel: "images/kreatin.svg", aciklama: "Ölçmeye gerek kalmadan, her yerde kolayca kullanılan kapsül form.", oneCikan: false },
-  { id: 7, ad: "İleri Güç BCAA 2:1:1", altBaslik: "Toparlanma Desteği", kategori: "toparlanma", fiyat: 649, gorsel: "images/toparlanma.svg", aciklama: "Antrenman sırasında ve sonrasında kullanılabilen dallı zincirli amino asitler.", oneCikan: false },
-  { id: 8, ad: "İleri Güç Glutamin", altBaslik: "Gece Toparlanması", kategori: "toparlanma", fiyat: 549, gorsel: "images/toparlanma.svg", aciklama: "Yoğun antrenman haftalarında toparlanmayı destekleyen glutamin tozu.", oneCikan: false }
+  { id: 1, ad: "İleri Güç Whey İzolat", altBaslik: "Clean Bulk Formula", kategori: "protein", fiyat: 2299, gorsel: "images/urun-whey.jpg", aciklama: "Porsiyon başına 25 g hızlı emilen izolat protein. Temiz büyüme dönemi için günlük temel destek.", oneCikan: true },
+  { id: 2, ad: "İleri Güç Creatine Monohydrate", altBaslik: "Maksimum Güç", kategori: "guc", fiyat: 749, gorsel: "images/urun-kreatin.jpg", aciklama: "Mikronize saf kreatin monohidrat. Ağır setlerde güç ve dayanıklılık desteği.", oneCikan: true },
+  { id: 3, ad: "İleri Güç Pre-Workout", altBaslik: "Patlayıcı Enerji", kategori: "enerji", fiyat: 999, gorsel: "images/urun-preworkout.jpg", aciklama: "Ağır antrenmanlar için maksimum odaklanma ve temiz enerji.", oneCikan: true },
+  { id: 4, ad: "İleri Güç Clean Gainer", altBaslik: "Kontrollü Kilo Artışı", kategori: "protein", fiyat: 1599, gorsel: "images/urun-gainer.jpg", aciklama: "Kalori ihtiyacını karşılamakta zorlananlar için karbonhidrat ve protein karışımı.", oneCikan: false },
+  { id: 5, ad: "İleri Güç Elektrolit", altBaslik: "Toparlanma Desteği", kategori: "toparlanma", fiyat: 449, gorsel: "images/urun-elektrolit.jpg", aciklama: "Terle kaybedilen mineralleri yerine koymaya yardımcı elektrolit karışımı.", oneCikan: false },
+  { id: 6, ad: "İleri Güç Omega-3", altBaslik: "Günlük Destek", kategori: "toparlanma", fiyat: 599, gorsel: "images/urun-omega3.jpg", aciklama: "Balık yağı kaynaklı omega-3 yumuşak kapsül.", oneCikan: false },
+  { id: 7, ad: "İleri Güç Multivitamin", altBaslik: "Günlük Vitamin Desteği", kategori: "enerji", fiyat: 499, gorsel: "images/urun-multivitamin.jpg", aciklama: "Yoğun antrenman temposunda günlük vitamin ve mineral desteği, 90 kapsül.", oneCikan: false }
 ];
 
 // Kategori kodlarının ekranda görünen adları

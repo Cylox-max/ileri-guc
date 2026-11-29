@@ -4,8 +4,8 @@
 
 İleri Güç; ağırlık antrenmanına odaklanan ve **clean bulk** (temiz büyüme) hedefleyen sporcular için hazırlanmış, çok sayfalı ve mobil uyumlu bir takviye ve performans web sitesidir.
 
-🔗 **Canlı site:** https://KULLANICI-ADI.github.io/ileri-guc/
-📁 **GitHub deposu:** https://github.com/KULLANICI-ADI/ileri-guc
+🔗 **Canlı site:** https://cylox-max.github.io/ileri-guc/
+📁 **GitHub deposu:** https://github.com/Cylox-max/ileri-guc
 
 ---
 
@@ -75,8 +75,9 @@ ileri-guc/
 ├── js/
 │   └── app.js
 └── images/
-    ├── favicon.svg, hero.svg, hakkimizda.svg
-    ├── protein.svg, kreatin.svg, enerji.svg, toparlanma.svg
+    ├── logo.jpg, hakkimizda.jpg
+    ├── urun-whey.jpg, urun-kreatin.jpg, urun-preworkout.jpg, urun-gainer.jpg
+    ├── urun-elektrolit.jpg, urun-omega3.jpg, urun-multivitamin.jpg
     └── ekran-*.png (README ekran görüntüleri)
 ```
 
@@ -104,7 +105,7 @@ Daha önce masaüstü uygulaması olarak tasarladığım İleri Güç markasın�
 
 ## 8. Kaynaklar ve Etik Beyan
 
-- Ürün görselleri ve ikonlar bu proje için SVG olarak çizilmiş yer tutuculardır; gerçek ürün fotoğraflarıyla aynı dosya adı kullanılarak değiştirilebilir.
+- Logo (`logo.jpg`), ürün fotoğrafları (`urun-*.jpg`) ve hakkımızda görseli (`hakkimizda.jpg`) bu proje için yapay zekâ görsel üretim aracı (**Gemini**) kullanılarak üretilmiş, web için en fazla 800px genişliğe sıkıştırılmıştır.
 - Döviz kuru verisi: [ExchangeRate-API açık uç noktası](https://open.er-api.com) (ücretsiz, anahtarsız).
 - Ürünler, fiyatlar ve marka içerikleri kurgusaldır; gerçek bir şirkete ait değildir.
 - Kodun hazırlanmasında yapay zekâ aracından (Claude) destek alınmıştır; tüm kod tarafımdan incelenmiş, test edilmiş ve açıklanabilir durumdadır.
