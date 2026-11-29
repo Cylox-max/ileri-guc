@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="koyu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="İleri Güç günlük makro ve kalori hesaplayıcı: protein, karbonhidrat ve yağ alımını gir, kalori ve VKİ hedef analizini gör.">
+  <title>Makro ve VKİ Analizi | İleri Güç</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="#icerik" class="icerige-gec">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="kapsayici ust-bar">
+      <a href="index.html" class="logo" aria-label="İleri Güç ana sayfa">İLERİ GÜÇ</a>
+
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">ANA SAYFA</a></li>
+          <li><a href="takviyeler.html">TAKVİYELER</a></li>
+          <li><a href="makro.html" class="aktif" aria-current="page">MAKRO &amp; ANALİZ</a></li>
+          <li><a href="hakkimizda.html">BİZ KİMİZ?</a></li>
+          <li><a href="iletisim.html">İLETİŞİM</a></li>
+        </ul>
+      </nav>
+
+      <div class="ust-araclar">
+        <a href="takviyeler.html#sepet" class="sepet-link" aria-label="Sepete git">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L21 8H6"/></svg>
+          <span id="sepet-sayac" class="sepet-sayac">0</span>
+        </a>
+        <button id="tema-butonu" class="ikon-buton" type="button" aria-label="Aydınlık temaya geç">☀</button>
+        <button id="menu-butonu" class="ikon-buton menu-butonu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+
+    <section class="sayfa-basligi">
+      <div class="kapsayici">
+        <h1>GÜNLÜK MAKRO TAKİBİ</h1>
+        <p>Günlük makrolarını ve fiziksel verilerini gir; toplam kalori, makro dağılımı, VKİ ve clean bulk hedef analizini anında gör.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici makro-duzeni">
+        <!-- Giriş formu -->
+        <form id="makro-formu" class="kart" novalidate>
+          <h2>Verilerini Gir</h2>
+          <p id="makro-mesaji" class="mesaj" role="alert" hidden></p>
+          <div class="form-satiri">
+            <div class="form-grubu">
+              <label for="protein">Protein (g)</label>
+              <input type="text" inputmode="decimal" id="protein" placeholder="ör. 150" aria-describedby="protein-hata">
+              <p id="protein-hata" class="alan-hatasi" aria-live="polite"></p>
+            </div>
+            <div class="form-grubu">
+              <label for="karbonhidrat">Karbonhidrat (g)</label>
+              <input type="text" inputmode="decimal" id="karbonhidrat" placeholder="ör. 300" aria-describedby="karbonhidrat-hata">
+              <p id="karbonhidrat-hata" class="alan-hatasi" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form-satiri">
+            <div class="form-grubu">
+              <label for="yag">Sağlıklı Yağ (g)</label>
+              <input type="text" inputmode="decimal" id="yag" placeholder="ör. 70" aria-describedby="yag-hata">
+              <p id="yag-hata" class="alan-hatasi" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form-satiri">
+            <div class="form-grubu">
+              <label for="boy">Boy (cm)</label>
+              <input type="text" inputmode="decimal" id="boy" placeholder="ör. 183" aria-describedby="boy-hata">
+              <p id="boy-hata" class="alan-hatasi" aria-live="polite"></p>
+            </div>
+            <div class="form-grubu">
+              <label for="kilo">Kilo (kg)</label>
+              <input type="text" inputmode="decimal" id="kilo" placeholder="ör. 85" aria-describedby="kilo-hata">
+              <p id="kilo-hata" class="alan-hatasi" aria-live="polite"></p>
+            </div>
+          </div>
+          <button type="submit" class="buton">ANALİZ ET</button>
+          <p class="not-metni">1 g protein ve karbonhidrat 4 kcal, 1 g yağ 9 kcal olarak hesaplanır. Sonuçlar genel bilgi amaçlıdır.</p>
+        </form>
+
+        <!-- Sonuç kutusu -->
+        <section class="kart sonuc-kutusu" aria-live="polite" aria-labelledby="sonuc-basligi">
+          <h2 id="sonuc-basligi">Analiz Sonucu</h2>
+          <p>Toplam enerji</p>
+          <p id="toplam-kalori" class="buyuk-sonuc">0 kcal</p>
+
+          <div class="makro-cubuk">
+            <div class="makro-cubuk-ust"><span>Protein</span><span id="protein-yuzde">%0</span></div>
+            <div class="cubuk"><div id="protein-cubuk" class="cubuk-dolu"></div></div>
+          </div>
+          <div class="makro-cubuk">
+            <div class="makro-cubuk-ust"><span>Karbonhidrat</span><span id="karbonhidrat-yuzde">%0</span></div>
+            <div class="cubuk"><div id="karbonhidrat-cubuk" class="cubuk-dolu"></div></div>
+          </div>
+          <div class="makro-cubuk">
+            <div class="makro-cubuk-ust"><span>Yağ</span><span id="yag-yuzde">%0</span></div>
+            <div class="cubuk"><div id="yag-cubuk" class="cubuk-dolu"></div></div>
+          </div>
+
+          <ul class="analiz-listesi">
+            <li id="vki-sonucu">Fiziksel verilerinizi girin ve analizi başlatın.</li>
+            <li id="kalori-yorumu">Kalori hedef yorumu burada görünecek.</li>
+            <li id="protein-yorumu">Protein hedef yorumu burada görünecek.</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- Analiz geçmişi (localStorage) -->
+    <section class="bolum bolum-ust-yok">
+      <div class="kapsayici">
+        <div class="kart">
+          <div class="arac-cubugu">
+            <h2 class="bosluksuz">Analiz Geçmişi</h2>
+            <button type="button" id="gecmisi-temizle" class="buton buton-cizgili buton-kucuk">Geçmişi Temizle</button>
+          </div>
+          <div class="tablo-kapsayici">
+            <table>
+              <caption class="gizli-etiket">Son 10 analiz kaydı</caption>
+              <thead>
+                <tr><th scope="col">Tarih</th><th scope="col">Kalori</th><th scope="col">Kilo</th><th scope="col">VKİ</th></tr>
+              </thead>
+              <tbody id="gecmis-tablosu">
+                <tr><td colspan="4">Henüz kayıtlı analiz yok.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="kapsayici alt-bilgi">
+      <section aria-label="Marka">
+        <p class="logo">İLERİ GÜÇ</p>
+        <p id="motivasyon" class="motivasyon">"Disiplin, hedefinle arandaki tek köprüdür." – İleri Güç Ekibi</p>
+      </section>
+      <nav aria-label="Alt menü">
+        <h2>SAYFALAR</h2>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="takviyeler.html">Takviyeler</a></li>
+          <li><a href="makro.html">Makro &amp; Analiz</a></li>
+          <li><a href="hakkimizda.html">Biz Kimiz?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <section aria-label="Bize ulaşın">
+        <h2>BİZE ULAŞIN</h2>
+        <ul>
+          <li>destek@ileriguc.com</li>
+          <li>Instagram: @ileriguc</li>
+          <li>YouTube: İleri Güç TV</li>
+        </ul>
+      </section>
+    </div>
+    <p class="telif">© 2026 İleri Güç. Tüm hakları saklıdır.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="koyu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="İleri Güç: ağırlık antrenmanı yapan ve clean bulk hedefleyen sporcular için premium takviye ve performans platformu.">
+  <title>İleri Güç | Limitleri Aşın</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="#icerik" class="icerige-gec">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="kapsayici ust-bar">
+      <a href="index.html" class="logo" aria-label="İleri Güç ana sayfa">İLERİ GÜÇ</a>
+
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" class="aktif" aria-current="page">ANA SAYFA</a></li>
+          <li><a href="takviyeler.html">TAKVİYELER</a></li>
+          <li><a href="makro.html">MAKRO &amp; ANALİZ</a></li>
+          <li><a href="hakkimizda.html">BİZ KİMİZ?</a></li>
+          <li><a href="iletisim.html">İLETİŞİM</a></li>
+        </ul>
+      </nav>
+
+      <div class="ust-araclar">
+        <a href="takviyeler.html#sepet" class="sepet-link" aria-label="Sepete git">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L21 8H6"/></svg>
+          <span id="sepet-sayac" class="sepet-sayac">0</span>
+        </a>
+        <button id="tema-butonu" class="ikon-buton" type="button" aria-label="Aydınlık temaya geç">☀</button>
+        <button id="menu-butonu" class="ikon-buton menu-butonu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+
+    <!-- Karşılama alanı -->
+    <section class="karsilama">
+      <div class="kapsayici karsilama-izgara">
+        <div>
+          <h1>LİMİTLERİ <span class="vurgu-altin">AŞIN.</span></h1>
+          <p class="karsilama-metin">Sadece ağırlık kaldırmaya odaklan. Clean bulk stratejisiyle hedefine giden yolda ihtiyacın olan tek premium platform.</p>
+          <div class="karsilama-butonlar">
+            <a href="takviyeler.html" class="buton">PREMİUM ÜRÜNLERİ KEŞFET</a>
+            <a href="makro.html" class="buton buton-cizgili">MAKRONU HESAPLA</a>
+          </div>
+        </div>
+        <div class="one-cikan-urun">
+          <img src="images/hero.svg" alt="İleri Güç Premium Pre-Workout ürün kutusu" width="380" height="380">
+          <h2>PREMIUM PRE-WORKOUT SERİSİ</h2>
+          <p>Ağır antrenmanlar için maksimum odaklanma. Patlayıcı güç ve temiz enerji ile limitleri zorla.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avantaj kartları -->
+    <section class="bolum">
+      <div class="kapsayici">
+        <h2 class="bolum-baslik">Neden <span class="vurgu-metin">İleri Güç?</span></h2>
+        <p class="bolum-aciklama">Güç antrenmanına odaklanan sporcular için tasarlanmış dört temel avantaj.</p>
+        <div class="kart-izgara">
+          <article class="kart">
+            <div class="avantaj-ikon" aria-hidden="true">✓</div>
+            <h3>Temiz İçerik</h3>
+            <p>Gereksiz dolgu maddesi olmadan, etiketi açık ve anlaşılır formüller.</p>
+          </article>
+          <article class="kart">
+            <div class="avantaj-ikon" aria-hidden="true">⚡</div>
+            <h3>Performans Odaklı</h3>
+            <p>Ağır setler, yüksek hacim ve düzenli gelişim için seçilmiş ürünler.</p>
+          </article>
+          <article class="kart">
+            <div class="avantaj-ikon" aria-hidden="true">%</div>
+            <h3>Makro Takibi</h3>
+            <p>Ücretsiz hesaplayıcı ile günlük kalorini ve VKİ değerini anında öğren.</p>
+          </article>
+          <article class="kart">
+            <div class="avantaj-ikon" aria-hidden="true">★</div>
+            <h3>Bilimsel Yaklaşım</h3>
+            <p>Doğru beslenme ve disiplinli antrenmanı birleştiren rehber içerikler.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Öne çıkan ürünler (app.js ile doldurulur) -->
+    <section class="bolum">
+      <div class="kapsayici">
+        <h2 class="bolum-baslik">Öne Çıkan <span class="vurgu-metin">Takviyeler</span></h2>
+        <p class="bolum-aciklama">En çok tercih edilen üç ürünümüz.</p>
+        <div id="one-cikan-urunler" class="kart-izgara">
+          <p>Ürünler yükleniyor...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yönlendirmeler -->
+    <section class="bolum">
+      <div class="kapsayici">
+        <h2 class="bolum-baslik">Nereden <span class="vurgu-metin">Başlamak İstersin?</span></h2>
+        <p class="bolum-aciklama">Hedefine uygun bölüme hızlıca geç.</p>
+        <div class="kart-izgara">
+          <a href="takviyeler.html" class="kart yonlendirme-karti">
+            <h3>Takviyeler</h3>
+            <p>Protein, kreatin, enerji ve toparlanma ürünlerini filtrele, karşılaştır, sepete ekle.</p>
+            <span>Ürünlere git →</span>
+          </a>
+          <a href="makro.html" class="kart yonlendirme-karti">
+            <h3>Makro &amp; Analiz</h3>
+            <p>Günlük protein, karbonhidrat ve yağ alımını gir; kalori ve VKİ analizini gör.</p>
+            <span>Hesaplayıcıyı aç →</span>
+          </a>
+          <a href="hakkimizda.html" class="kart yonlendirme-karti">
+            <h3>Biz Kimiz?</h3>
+            <p>Vizyonumuzu, temel değerlerimizi ve sık sorulan soruların cevaplarını oku.</p>
+            <span>Bizi tanı →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="kapsayici alt-bilgi">
+      <section aria-label="Marka">
+        <p class="logo">İLERİ GÜÇ</p>
+        <p id="motivasyon" class="motivasyon">"Disiplin, hedefinle arandaki tek köprüdür." – İleri Güç Ekibi</p>
+      </section>
+      <nav aria-label="Alt menü">
+        <h2>SAYFALAR</h2>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="takviyeler.html">Takviyeler</a></li>
+          <li><a href="makro.html">Makro &amp; Analiz</a></li>
+          <li><a href="hakkimizda.html">Biz Kimiz?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <section aria-label="Bize ulaşın">
+        <h2>BİZE ULAŞIN</h2>
+        <ul>
+          <li>destek@ileriguc.com</li>
+          <li>Instagram: @ileriguc</li>
+          <li>YouTube: İleri Güç TV</li>
+        </ul>
+      </section>
+    </div>
+    <p class="telif">© 2026 İleri Güç. Tüm hakları saklıdır.</p>
+  </footer>
+</body>
+</html>

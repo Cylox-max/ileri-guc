@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="koyu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="İleri Güç ile iletişime geçin: ürün, sipariş ve iş birliği sorularınız için iletişim formu.">
+  <title>İletişim | İleri Güç</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="#icerik" class="icerige-gec">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="kapsayici ust-bar">
+      <a href="index.html" class="logo" aria-label="İleri Güç ana sayfa">İLERİ GÜÇ</a>
+
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">ANA SAYFA</a></li>
+          <li><a href="takviyeler.html">TAKVİYELER</a></li>
+          <li><a href="makro.html">MAKRO &amp; ANALİZ</a></li>
+          <li><a href="hakkimizda.html">BİZ KİMİZ?</a></li>
+          <li><a href="iletisim.html" class="aktif" aria-current="page">İLETİŞİM</a></li>
+        </ul>
+      </nav>
+
+      <div class="ust-araclar">
+        <a href="takviyeler.html#sepet" class="sepet-link" aria-label="Sepete git">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L21 8H6"/></svg>
+          <span id="sepet-sayac" class="sepet-sayac">0</span>
+        </a>
+        <button id="tema-butonu" class="ikon-buton" type="button" aria-label="Aydınlık temaya geç">☀</button>
+        <button id="menu-butonu" class="ikon-buton menu-butonu" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+
+    <section class="sayfa-basligi">
+      <div class="kapsayici">
+        <h1>İLETİŞİM</h1>
+        <p>Ürünler, siparişler veya iş birlikleri hakkında sorularını bize yaz; en kısa sürede dönüş yapalım.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kapsayici iletisim-duzeni">
+        <!-- İletişim bilgileri -->
+        <section class="kart" aria-labelledby="bilgi-basligi">
+          <h2 id="bilgi-basligi">İletişim Bilgileri</h2>
+          <ul class="iletisim-bilgileri">
+            <li><strong>E-posta</strong>destek@ileriguc.com</li>
+            <li><strong>Web</strong>www.ileriguc.com</li>
+            <li><strong>Instagram</strong>@ileriguc</li>
+            <li><strong>YouTube</strong>İleri Güç TV</li>
+            <li><strong>Çalışma Saatleri</strong>Hafta içi 09.00 – 18.00</li>
+          </ul>
+        </section>
+
+        <!-- İletişim formu: doğrulama app.js içinde -->
+        <form id="iletisim-formu" class="kart" novalidate>
+          <h2>Bize Yazın</h2>
+          <p id="form-mesaji" class="mesaj" role="alert" hidden></p>
+
+          <div class="form-satiri">
+            <div class="form-grubu">
+              <label for="ad-soyad">Ad Soyad *</label>
+              <input type="text" id="ad-soyad" autocomplete="name" aria-describedby="ad-soyad-hata">
+              <p id="ad-soyad-hata" class="alan-hatasi"></p>
+            </div>
+            <div class="form-grubu">
+              <label for="eposta">E-posta *</label>
+              <input type="email" id="eposta" autocomplete="email" aria-describedby="eposta-hata">
+              <p id="eposta-hata" class="alan-hatasi"></p>
+            </div>
+          </div>
+
+          <div class="form-satiri">
+            <div class="form-grubu">
+              <label for="telefon">Telefon (isteğe bağlı)</label>
+              <input type="tel" id="telefon" autocomplete="tel" placeholder="05xx xxx xx xx" aria-describedby="telefon-hata">
+              <p id="telefon-hata" class="alan-hatasi"></p>
+            </div>
+            <div class="form-grubu">
+              <label for="konu">Konu *</label>
+              <select id="konu" aria-describedby="konu-hata">
+                <option value="">Seçiniz</option>
+                <option value="urun">Ürün bilgisi</option>
+                <option value="siparis">Sipariş ve teslimat</option>
+                <option value="isbirligi">İş birliği</option>
+                <option value="diger">Diğer</option>
+              </select>
+              <p id="konu-hata" class="alan-hatasi"></p>
+            </div>
+          </div>
+
+          <div class="form-grubu">
+            <label for="mesaj">Mesajınız *</label>
+            <textarea id="mesaj" aria-describedby="mesaj-hata" placeholder="En az 20 karakter"></textarea>
+            <p id="mesaj-hata" class="alan-hatasi"></p>
+          </div>
+
+          <div class="form-grubu">
+            <label class="onay-satiri" for="onay">
+              <input type="checkbox" id="onay" aria-describedby="onay-hata">
+              Bilgilerimin yalnızca bu mesaja dönüş yapmak için kullanılmasını onaylıyorum.
+            </label>
+            <p id="onay-hata" class="alan-hatasi"></p>
+          </div>
+
+          <button type="submit" class="buton">GÖNDER</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="kapsayici alt-bilgi">
+      <section aria-label="Marka">
+        <p class="logo">İLERİ GÜÇ</p>
+        <p id="motivasyon" class="motivasyon">"Disiplin, hedefinle arandaki tek köprüdür." – İleri Güç Ekibi</p>
+      </section>
+      <nav aria-label="Alt menü">
+        <h2>SAYFALAR</h2>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="takviyeler.html">Takviyeler</a></li>
+          <li><a href="makro.html">Makro &amp; Analiz</a></li>
+          <li><a href="hakkimizda.html">Biz Kimiz?</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <section aria-label="Bize ulaşın">
+        <h2>BİZE ULAŞIN</h2>
+        <ul>
+          <li>destek@ileriguc.com</li>
+          <li>Instagram: @ileriguc</li>
+          <li>YouTube: İleri Güç TV</li>
+        </ul>
+      </section>
+    </div>
+    <p class="telif">© 2026 İleri Güç. Tüm hakları saklıdır.</p>
+  </footer>
+</body>
+</html>
