@@ -108,7 +108,7 @@ Daha önce masaüstü uygulaması olarak tasarladığım İleri Güç markasın�
 - Logo (`logo.jpg`), ürün fotoğrafları (`urun-*.jpg`) ve hakkımızda görseli (`hakkimizda.jpg`) bu proje için yapay zekâ görsel üretim aracı (**Gemini**) kullanılarak üretilmiş, web için en fazla 800px genişliğe sıkıştırılmıştır.
 - Döviz kuru verisi: [ExchangeRate-API açık uç noktası](https://open.er-api.com) (ücretsiz, anahtarsız).
 - Ürünler, fiyatlar ve marka içerikleri kurgusaldır; gerçek bir şirkete ait değildir.
-- Kodun hazırlanmasında yapay zekâ aracından (Claude) destek alınmıştır; tüm kod tarafımdan incelenmiş, test edilmiş ve açıklanabilir durumdadır.
+- Kod: Hata ayıklama ve takılınan küçük teknik detaylar için yapay zekâdan bilgi desteği alındı.
 
 ---
 
